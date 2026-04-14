@@ -1,0 +1,14 @@
+{
+  "api_keys": {
+    "tickertome": "YOUR_TICKERTOME_API_KEY_HERE"
+  },
+  "default_portfolio": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "SPY",
+    "BRK.B"
+  ],
+  "refresh_frequency_hours": 24,
+  "congressional_lookback_days": 90
+}
