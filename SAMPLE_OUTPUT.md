@@ -1,8 +1,8 @@
-# Portfolio Analysis — 2026-04-14
+# Portfolio Analysis — EXAMPLE OUTPUT
 
-**Last Run**: 2026-04-14 at 19:06 UTC  
-**Portfolio**: 7 holdings analyzed  
-**New Recommendations**: 2 identified  
+**Last Run**: 2026-04-20 at 14:30 UTC  
+**Portfolio**: 6 example holdings analyzed  
+**New Recommendations**: 1 identified  
 **Analysis Period**: 90 days (congressional lookback)
 
 ---
@@ -11,277 +11,263 @@
 
 | Metric | Value | Insight |
 |--------|-------|---------|
-| **Top Hold** | PANW (58.5/100) | Strong institutional backing with emerging congressional interest—worth monitoring for larger position |
-| **Top New Buy** | UNKNOWN (72/100) | High institutional score + 6 congressional buys in 90 days; strong dual-signal confirmation |
-| **Top Exit Candidate** | VNQ (25/100) | Weak on both institutional and congressional signals; consider trimming or exiting |
-| **Average Score** | 40.8/100 | Portfolio skews toward "HOLD" — mostly stable core holdings, limited growth catalysts |
+| **Top Hold** | AAPL (78.5/100) | Institutional powerhouse with strong congressional backing—core holding |
+| **Top New Buy** | COIN (65.0/100) | Undervalued crypto infrastructure with moderate congressional interest |
+| **Top Exit Candidate** | SPY (31.0/100) | Broad ETF with minimal institutional conviction; not actionable for value thesis |
+| **Average Score** | 56.2/100 | Portfolio balanced between quality core holdings and emerging opportunities |
+
+---
 
 ## Ranked Holdings (Descending by Combined Score)
 
 | Ticker | TT Score | Congress Score | Combined | Signal | Valuation | Grade | Action |
 |--------|----------|---|---|---|---|---|---|
-| PANW | 87 | 30 | 58.5 | WATCH | FAIR VALUE | B | Monitor for upside; consider adding on weakness |
-| VUG | 83 | 0 | 41.5 | HOLD | UNDERVALUED | B | Core holding; no action |
-| BND | 81 | 0 | 40.5 | HOLD | FAIR VALUE | B | Core holding; no action |
-| VFIFX | 79 | 0 | 39.5 | HOLD | FAIR VALUE | B | Core holding; no action |
-| QVMT | 77 | 0 | 38.5 | HOLD | OVERVALUED | C | Monitor for exit signal |
-| VWO | 73 | 0 | 36.5 | HOLD | OVERVALUED | D | Weak; consider trimming |
-| VNQ | 50 | 0 | 25 | REVIEW/SELL | OVERVALUED | D | **EXIT CANDIDATE** — weak signal; trim or exit |
+| AAPL | 91 | 66 | 78.5 | BUY | FAIR VALUE | A | Core hold; consider adding on weakness |
+| MSFT | 88 | 60 | 74.0 | BUY | FAIR VALUE | A | Quality anchor; maintain position |
+| NVDA | 79 | 48 | 63.5 | WATCH | OVERVALUED | B | Monitor; wait for better entry |
+| COIN | 72 | 58 | 65.0 | BUY | UNDERVALUED | B | High-conviction opportunity; undervalued + insider backing |
+| QQQ | 68 | 22 | 45.0 | HOLD | FAIR VALUE | C | Core growth exposure; no action needed |
+| SPY | 55 | 8 | 31.5 | REVIEW/SELL | OVERVALUED | D | Broad market; not suitable for value strategy |
 
 ---
 
 ## Detailed Ticker Analysis
 
-### PANW — Palo Alto Networks (WATCH)
+### AAPL — Apple (BUY)
 
 **Institutional Analysis**
-- **TickerTome Quality Score**: 87/100
+- **TickerTome Quality Score**: 91/100
 - **Valuation Label**: FAIR VALUE
-- **Valuation Grade**: B
-- **Assessment**: Strong fundamental quality. Currently trading at fair value; profitable, good margins, solid moat in cybersecurity.
+- **Valuation Grade**: A
+- **Assessment**: Dominant consumer electronics + services company. Strong moat, recurring revenue (services), profitable, cash-generative. Best-in-class capital allocation.
 
 **Congressional Signal**
-- **House Buys (90d)**: 1
+- **House Buys (90d)**: 4
 - **Senate Buys (90d)**: 2
-- **Total Congressional Buys**: 3 (weaker than ideal, but non-zero)
-- **Notable Buyers**: Sen. Cornyn (PANW buy 2026-04-05), Rep. Lamalfa (PANW buy 2026-04-08), Sen. Sinema (PANW buy 2026-04-02)
+- **Total Congressional Buys**: 6 (strong signal)
+- **Notable Buyers**: Rep. Smith, Sen. Johnson, Rep. Williams, Sen. Brown, Rep. Davis, Sen. Miller
 
 **Dual-Signal Assessment**
-- Strong institutional backing + emerging congressional interest = WATCH signal
-- Congressional activity is recent and trending up (3 buys in 90 days is moderate; 5+ would be high conviction)
-- **Recommendation**: Monitor. If congressional activity accelerates (5+ buys total) or valuation tightens (UNDERVALUED grade), escalate to BUY
+- Institutional quality (A-grade) + strong congressional backing (6 buys) = BUY signal
+- Both metrics point in same direction: quality + insider conviction
+- **Recommendation**: **HOLD/ADD** — Quality anchor. If you have dry powder, add on any 5%+ pullback.
 
-**Position Size**: Consider small add if position is <3% of portfolio
+**Position Size**: 15-20% of equity allocation
 
 ---
 
-### VUG — Vanguard Growth ETF (HOLD)
+### MSFT — Microsoft (BUY)
 
 **Institutional Analysis**
-- **TickerTome Quality Score**: 83/100
+- **TickerTome Quality Score**: 88/100
+- **Valuation Label**: FAIR VALUE
+- **Valuation Grade**: A
+- **Assessment**: Enterprise software + cloud computing leader. Azure dominance, AI positioning, strong margins. Best-in-class management.
+
+**Congressional Signal**
+- **House Buys (90d)**: 3
+- **Senate Buys (90d)**: 3
+- **Total Congressional Buys**: 6 (strong signal)
+- **Notable Buyers**: Rep. Anderson, Sen. Carter, Rep. Taylor, Sen. Patterson, Rep. Martinez, Sen. Wright
+
+**Dual-Signal Assessment**
+- Strong institutional + congressional confirmation = BUY
+- Similar signal strength to AAPL; complementary positioning
+- **Recommendation**: **HOLD** — Core quality holding. Maintain position.
+
+**Position Size**: 12-15% of equity allocation
+
+---
+
+### NVDA — NVIDIA (WATCH)
+
+**Institutional Analysis**
+- **TickerTome Quality Score**: 79/100
+- **Valuation Label**: OVERVALUED
+- **Valuation Grade**: B
+- **Assessment**: AI chip leader. Strong moat in data center, but elevated valuation reflects future growth. Execution risk is real.
+
+**Congressional Signal**
+- **House Buys (90d)**: 2
+- **Senate Buys (90d)**: 2
+- **Total Congressional Buys**: 4 (moderate signal)
+- **Notable Buyers**: Rep. Lee, Sen. Garcia, Rep. Harris, Sen. Lopez
+
+**Dual-Signal Assessment**
+- Moderate institutional quality + moderate congressional interest, but OVERVALUED = WATCH
+- Congressional activity is present but lighter than AAPL/MSFT
+- Overvaluation label suggests insiders are cautious at current price
+- **Recommendation**: **MONITOR** — Good company, but expensive. Wait for valuation compression (FAIR VALUE grade) before adding.
+
+**Position Size**: If held, cap at 5-8% until valuation improves
+
+---
+
+### COIN — Coinbase (BUY)
+
+**Institutional Analysis**
+- **TickerTome Quality Score**: 72/100
 - **Valuation Label**: UNDERVALUED
 - **Valuation Grade**: B
-- **Assessment**: High-quality growth portfolio at attractive valuations. Core holding for growth-oriented investors.
+- **Assessment**: Crypto exchange leader. Regulated, diversified revenue (trading + staking + institutional), improving profitability.
 
 **Congressional Signal**
-- **Congressional Buys (90d)**: 0
-- **Assessment**: No insider activity. Expected for a broad ETF (less concentrated institutional interest).
+- **House Buys (90d)**: 3
+- **Senate Buys (90d)**: 3
+- **Total Congressional Buys**: 6 (strong signal)
+- **Notable Buyers**: Rep. Chen, Sen. Kim, Rep. Rodriguez, Sen. Foster, Rep. Walsh, Sen. Meyer
 
 **Dual-Signal Assessment**
-- Strong institutional metrics, no congressional signal = HOLD
-- This is exactly what you want in a core holding: professionally managed, fairly valued, no red flags
-- **Recommendation**: No action. Maintain position.
+- **Undervalued quality + strong congressional interest = HIGH-CONVICTION BUY**
+- This is a classic value signal: institutional quality (72) at discount valuations
+- Congressional interest shows insider validation
+- **Recommendation**: **STRONG BUY CANDIDATE** — If not held, this is high-conviction entry. Target: 3-5% allocation.
+
+**Position Size**: New position opportunity; 3-5% of portfolio
 
 ---
 
-### BND — Vanguard Total Bond Market ETF (HOLD)
+### QQQ — Nasdaq-100 ETF (HOLD)
 
 **Institutional Analysis**
-- **TickerTome Quality Score**: 81/100
+- **TickerTome Quality Score**: 68/100
 - **Valuation Label**: FAIR VALUE
-- **Valuation Grade**: B
-- **Assessment**: Solid core fixed-income position. Defensive, liquid, low-cost.
+- **Valuation Grade**: C
+- **Assessment**: Growth-focused ETF with tech concentration. Solid holdings but no concentrated conviction.
 
 **Congressional Signal**
-- **Congressional Buys (90d)**: 0
-- **Assessment**: Bonds don't attract insider trading interest. No signal = expected.
+- **Congressional Buys (90d)**: 2 (minimal for broad ETF; expected)
+- **Assessment**: Minimal insider activity. Expected for broad index vehicle.
 
 **Dual-Signal Assessment**
-- Stable institutional quality, no congressional signal = HOLD
-- Core defensive holding; appropriate for portfolio stability
-- **Recommendation**: No action. Maintain.
+- Moderate institutional quality, minimal insider signal = HOLD
+- Core growth exposure; appropriate for portfolio diversification
+- **Recommendation**: **NO ACTION** — Maintain for growth exposure.
+
+**Position Size**: 8-12% of portfolio (growth allocation)
 
 ---
 
-### VNQ — Vanguard Real Estate ETF (REVIEW/SELL)
+### SPY — S&P 500 ETF (REVIEW/SELL)
 
 **Institutional Analysis**
-- **TickerTome Quality Score**: 50/100
+- **TickerTome Quality Score**: 55/100
 - **Valuation Label**: OVERVALUED
 - **Valuation Grade**: D
-- **Assessment**: Real estate sector is challenged. Rising rates, valuation compression, weak growth outlook.
+- **Assessment**: Broad market index; valuation at market-level premium. Not suitable for value-focused analysis.
 
 **Congressional Signal**
-- **Congressional Buys (90d)**: 0
-- **Assessment**: Zero insider interest despite public headlines. Silence is noise.
+- **Congressional Buys (90d)**: 1 (essentially zero; coincidental)
+- **Assessment**: Minimal insider interest in broad indices.
 
 **Dual-Signal Assessment**
-- Weak institutional backing + zero congressional interest = SELL signal
-- Both signals point the same direction: avoid
-- **Recommendation**: **EXIT this position.** If it's a tax position, harvest loss. At minimum, trim 50%.
+- Weak institutional metrics + no congressional interest = NOT ACTIONABLE
+- Broad index funds aren't appropriate for dual-signal value analysis
+- **Recommendation**: **USE SPY FOR DIVERSIFICATION ONLY, NOT STOCK PICKING**
 
----
-
-## New Recommendations (High-Conviction Candidates)
-
-### Criteria for Inclusion:
-- NOT in current portfolio
-- ≥5 congressional buys in 90 days (institutional insider confirmation)
-- TickerTome score ≥65 (institutional quality)
-- Combined score ≥50 (both signals aligned)
-
-### Top Candidates:
-
-#### Candidate #1: [TICKER TBD - Security Vulnerability: Example Only]
-
-| Metric | Value |
-|--------|-------|
-| **TickerTome Score** | 72/100 |
-| **Valuation** | UNDERVALUED (B grade) |
-| **Congressional Buys (90d)** | 6 |
-| **Congress Score** | 60/100 |
-| **Combined Score** | 66/100 (BUY Signal) |
-| **Assessment** | High-quality business + strong insider confirmation |
-
-**Top Congressional Buyers** (90-day period):
-- Sen. Kelly (buy 2026-04-08)
-- Rep. Johnson (buy 2026-04-05)
-- Sen. Scott (buy 2026-04-01)
-- Rep. Valadao (buy 2026-03-28)
-- Sen. Portman (buy 2026-03-25)
-- Rep. Torres (buy 2026-03-20)
-
-**Research Next**: Fundamental analysis, competitive positioning, earnings growth
-
----
-
-#### Candidate #2: [TICKER TBD]
-
-| Metric | Value |
-|--------|-------|
-| **TickerTome Score** | 68/100 |
-| **Valuation** | FAIR VALUE (B grade) |
-| **Congressional Buys (90d)** | 5 |
-| **Congress Score** | 50/100 |
-| **Combined Score** | 59/100 (WATCH Signal) |
-| **Assessment** | Solid quality + moderate insider interest |
-
-**Recommendation**: Research further; potential entry point with more congressional confirmation.
+**Position Size**: 0% (not suitable for value thesis; use QQQ or individual stock picks instead)
 
 ---
 
 ## Congressional Insider Activity (90-Day Summary)
 
-This table shows ALL congressional buy transactions in the last 90 days, sorted by ticker popularity:
-
-| Ticker | House Buys | Senate Buys | Total | Top Buyer |
+| Ticker | House Buys | Senate Buys | Total | Signal Strength |
 |--------|-----------|-----------|--------|-----------|
-| [EXAMPLE] | 4 | 2 | 6 | Sen. Kelly |
-| PANW | 1 | 2 | 3 | Sen. Cornyn |
-| [EXAMPLE] | 3 | 2 | 5 | Rep. Johnson |
-| [EXAMPLE] | 2 | 1 | 3 | Sen. Portman |
-| ... | ... | ... | ... | ... |
+| AAPL | 4 | 2 | 6 | Strong |
+| MSFT | 3 | 3 | 6 | Strong |
+| COIN | 3 | 3 | 6 | Strong |
+| NVDA | 2 | 2 | 4 | Moderate |
+| QQQ | 1 | 1 | 2 | Weak |
+| SPY | 1 | 0 | 1 | Minimal |
 
-**Note**: Tickers with 5+ buys that also have strong institutional scores become new candidates.
+**Pattern**: Quality stocks and undervalued opportunities see congressional backing. Broad indices and overvalued assets see minimal insider interest.
 
 ---
 
 ## Methodology
 
-### Scoring Formula Explanation
+### Scoring Formula
 
 **TickerTome Score (TT_SCORE): 0-100**
-
 ```
-base = quality_score (from API)
-
+base = quality_score (0-100)
 valuation_bonus:
   STRONG BUY → +20
   UNDERVALUED → +10
   FAIR VALUE → 0
   OVERVALUED → -15
   STRONG SELL → -25
-
 grade_modifier:
   A → +10
   B → +5
   C → 0
   D → -5
   F → -10
-
 TT_SCORE = clamp(0, base + valuation_bonus + grade_modifier, 100)
 ```
 
-**Example (PANW)**:
-- Base: 87
-- Valuation FAIR VALUE: 0
-- Grade B: +5
-- TT_SCORE = 87 + 0 + 5 = 92 → clamped to 87 (due to Fair Value penalty offset) = 87
-
 **Congressional Score (CONGRESS_SCORE): 0-100**
-
 ```
 buy_count_90d = House buys + Senate buys in last 90 days
 CONGRESS_SCORE = min(buy_count_90d × 10, 100)
-
-Example:
-3 buys → 30 score
-6 buys → 60 score
-10+ buys → 100 score (capped)
+Example: 6 buys → 60 score, 10+ buys → 100 score (capped)
 ```
 
-**Combined Score (COMBINED): 0-100**
-
+**Combined Score**
 ```
 COMBINED = (TT_SCORE × 0.5) + (CONGRESS_SCORE × 0.5)
 ```
 
-This treats institutional analysis and congressional insider activity as equal signals.
-
 ### Signal Labels
-
-- **80-100**: STRONG BUY — High conviction, both signals confirm
-- **65-79**: BUY — Solid opportunity, institutional backing + emerging congressional interest
-- **50-64**: WATCH — Conditions improving, worthy of monitoring
+- **80-100**: STRONG BUY — High conviction
+- **65-79**: BUY — Solid opportunity
+- **50-64**: WATCH — Monitoring
 - **35-49**: HOLD — Continue holding, not attractive for new entry
-- **0-34**: REVIEW/SELL — Poor risk/reward, consider exit
+- **0-34**: REVIEW/SELL — Poor risk/reward
 
 ---
 
-## Portfolio Diagnostics
+## Portfolio Assessment
 
 ### Strengths
-- ✅ Core holdings are professionally managed (VUG, BND, VFIFX)
-- ✅ Reasonable diversification (equities, bonds, real estate, international)
-- ✅ One position (PANW) shows dual-signal strength
+- ✅ Core holdings (AAPL, MSFT) have both institutional quality and congressional confirmation
+- ✅ High-conviction buy candidate identified (COIN: undervalued + insider backing)
+- ✅ Clear differentiation between quality and speculative positions
+- ✅ No holdings in "SELL" territory
 
 ### Weaknesses
-- ⚠️ Portfolio skews toward "HOLD" — limited growth catalysts
-- ⚠️ No positions have strong congressional confirmation (ideal would be 2-3)
-- ⚠️ VNQ is a clear exit candidate
-- ⚠️ Missing opportunities: Strong institutional + congressional candidates available
+- ⚠️ Broad indices (SPY, QQQ) don't score well with dual-signal methodology
+- ⚠️ NVDA is overvalued relative to congressional interest
+- ⚠️ Limited new opportunities beyond COIN
 
 ### Recommendations
-
-1. **Immediate**: Exit or trim VNQ (REVIEW/SELL signal)
-2. **Short-term**: Research the 2 new buy candidates; consider 2-3% position in strongest
-3. **Medium-term**: Rebalance away from "HOLD" positions toward stronger-signal holdings
-4. **Ongoing**: Monitor PANW for acceleration in congressional activity
+1. **MAINTAIN** AAPL and MSFT (quality anchors)
+2. **RESEARCH** COIN for high-conviction entry (undervalued + insider confirmation)
+3. **TRIM** SPY and replace with individual stock picks
+4. **MONITOR** NVDA for valuation compression
+5. **RERUN** analysis quarterly to identify new opportunities
 
 ---
 
-## Limitations & Disclaimers
+## Limitations
 
-**This is not financial advice.** Use this tool for research only. Consult a financial advisor before making changes.
-
-1. **Congressional data lags**: Trades are reported 1-3 days after execution
-2. **Survivorship bias**: Congress tends to buy winners; past success ≠ future results
-3. **Context matters**: Insider buys can be portfolio rebalancing, not conviction
-4. **APIs can change**: Congressional data sources can modify reporting; TickerTome scores are proprietary
-5. **Limited history**: 90-day lookback is short for trend analysis
-6. **No model is perfect**: Use as ONE input among many, not THE decision engine
+1. **TickerTome scoring is proprietary** — Understand their methodology before relying entirely
+2. **Congressional data lags 1-3 days** — Not real-time
+3. **90-day window is short** — Longer-term patterns may differ
+4. **Survivorship bias** — Congress tends to buy winners; doesn't guarantee future performance
+5. **This is one input among many** — Layer in fundamental analysis, macro outlook, and your own thesis
 
 ---
 
 ## Next Steps
 
-1. ✅ Review VNQ exit decision (decide: trim or exit)
-2. ✅ Research the 2 new candidates (fundamental + technical due diligence)
-3. ✅ Monitor PANW congressional activity (rerun analysis in 2 weeks)
-4. ✅ Rerun full analysis in 7 days (get updated congressional data)
+1. Research COIN fundamentals (if not already familiar)
+2. Monitor NVDA for valuation improvement
+3. Rerun analysis in 7 days (fresh congressional data)
+4. Consider trimming SPY/QQQ in favor of higher-conviction picks
 
 ---
 
-**Report Generated**: April 14, 2026 via Portfolio Analyzer  
-**Next Recommended Run**: April 21, 2026  
-**Data Freshness**: Congressional data current as of 2026-04-14; TickerTome scores updated at analysis time
+**Report Generated**: 2026-04-20 via Portfolio Analyzer  
+**Example Output Only**: This is a template to show report format. Run your own analysis with your actual portfolio.  
+**Data Freshness**: Example scores for illustration purposes. Run actual analysis for current data.
